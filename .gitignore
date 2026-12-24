@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+# The original joblib is trusted local input only; publish the checked NPZ export instead.
+models/*.joblib
